@@ -164,4 +164,4 @@ Coverage includes complete project round trips, invalid-data protection, autosav
 
 This project extends [wy51ai/floorplan-3d](https://github.com/wy51ai/floorplan-3d) with editable layouts, complete project saving and loading, and improved wall interaction and snapping. The original author is **wuyi**, whose original social account is [@akokoi1](https://x.com/akokoi1).
 
-Released under the [MIT License](LICENSE), retaining the original copyright notice.
+[MIT + NO CLAUDE (MITNC-1.0)](LICENSE) applies only to material for which zhujiuyi holds copyright and has the right to license. Third-party material retains its original licenses; licenses already granted for earlier versions remain unaffected. The original upstream license is preserved in [LICENSE.upstream](LICENSE.upstream); MITNC applies only to zhujiuyi's own copyrightable additions and modifications.

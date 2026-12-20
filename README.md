@@ -164,4 +164,4 @@ node --test tests/*.test.cjs
 
 本项目基于 [wy51ai/floorplan-3d](https://github.com/wy51ai/floorplan-3d) 扩展，加入可编辑户型、完整方案保存加载、墙体交互及吸附改进。原项目作者为 **wuyi**，原项目社交帐号为 [@akokoi1](https://x.com/akokoi1)。
 
-采用 [MIT 许可协议](LICENSE)，保留原项目版权声明。
+[MIT + NO CLAUDE (MITNC-1.0)](LICENSE) 适用于 zhujiuyi 拥有版权且有权授权的内容；第三方内容仍遵循各自原有许可，已授予的旧版本许可不受影响。上游原许可完整保留于 [LICENSE.upstream](LICENSE.upstream)，MITNC 仅适用于 zhujiuyi 自有的新增与修改部分。
